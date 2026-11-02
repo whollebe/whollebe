@@ -95,11 +95,6 @@ Bienvenue sur mon dépôt de suivi du cursus 42. Ici, je regroupe mes projets r�
 
 ---
 
-## Statistiques GitHub
-![Stats de Willy67flex](https://github-readme-stats.vercel.app/api?username=Willy67flex&show_icons=true&theme=tokyonight)
-
----
-
 ## Me contacter
 * **Localisation** : Renens / Lausanne, Suisse
 * **Email** : williamhollebeque@gmail.com
