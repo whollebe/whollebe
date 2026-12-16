@@ -33,15 +33,15 @@ Fichier:  "Hello\nWorld\n42\n"
                                       BUFFER_SIZE = 5
 Appel 1:  read → "Hello"  → storage = "Hello"
           read → "\nWorl"  → storage = "Hello\nWorl"
-          ✂️ Extraction: "Hello\n"    → storage = "Worl"
+           Extraction: "Hello\n"    → storage = "Worl"
           → return "Hello\n"
 
 Appel 2:  read → "d\n42\n" → storage = "World\n42\n"
-          ✂️ Extraction: "World\n"   → storage = "42\n"
+           Extraction: "World\n"   → storage = "42\n"
           → return "World\n"
 
 Appel 3:  '\n' trouvé dans storage
-          ✂️ Extraction: "42\n"      → storage = ""
+           Extraction: "42\n"      → storage = ""
           → return "42\n"
 
 Appel 4:  read → 0 octets (EOF)
